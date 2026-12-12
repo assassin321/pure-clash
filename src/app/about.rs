@@ -1380,7 +1380,7 @@ mod tests {
                 assets: Vec::new(),
             },
             GitHubRelease {
-                tag_name: "v0.2.12".into(),
+                tag_name: "v0.3.3".into(),
                 name: Some("draft".into()),
                 body: Some("draft".into()),
                 published_at: None,
