@@ -182,7 +182,7 @@ impl LocalBaseline {
             tun.insert(Value::from("auto-detect-interface"), Value::from(true));
             tun.insert(
                 Value::from("dns-hijack"),
-                // 显式接管两种协议；1.19.34 内核会去掉协议前缀后统一匹配端口。
+                // 显式接管两种协议；1.19.35 内核会去掉协议前缀后统一匹配端口。
                 Value::Sequence(vec![
                     Value::from("udp://any:53"),
                     Value::from("tcp://any:53"),

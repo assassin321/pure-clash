@@ -54,6 +54,10 @@ impl TrayPopover {
             .shell
             .update(cx, |shell, cx| shell.open_or_focus_main_window(cx));
     }
+    
+    fn quit_app(&mut self, cx: &mut Context<Self>) {
+        AppShell::quit_global(cx);
+    }
 
     fn open_settings(&mut self, cx: &mut Context<Self>) {
         let _ = self.shell.update(cx, |shell, cx| {
@@ -608,6 +612,25 @@ fn render_footer(palette: Palette, cx: &mut Context<TrayPopover>) -> AnyElement 
                 .text_color(palette.surface)
                 .child(tr("tray.menu_open"))
                 .on_click(cx.listener(|this, _, _, cx| this.open_main_window(cx))),
+        )
+        .child(
+            div()
+                .id("tray-popover-quit")
+                .flex_1()
+                .h(px(34.0))
+                .rounded_md()
+                .bg(palette.surface_alt)
+                .border_1()
+                .border_color(palette.border)
+                .flex()
+                .items_center()
+                .justify_center()
+                .cursor_pointer()
+                .text_xs()
+                .font_semibold()
+                .text_color(palette.muted)
+                .child(tr("tray.menu_quit"))
+                .on_click(cx.listener(|this, _, _, cx| this.quit_app(cx))),
         )
         .child(
             div()
