@@ -34,6 +34,28 @@
       "archive_sha256": "05b3d60ccfd828ce62f5b70e1e24f15b8e4cda312e4795d82775ed3ce0c0ffcf",
       "binary_size": 68096126,
       "binary_sha256": "63e07c9ba9de49c6f5433bfeb4690a4b79e7542f1c8f50f14d708b3399fbeff9"
+    },
+    "macos-amd64": {
+      "platform": "macos",
+      "architecture": "amd64",
+      "build": "compatible",
+      "binary": "pc-mihomo",
+      "archive": "mihomo-darwin-amd64-compatible-v1.19.36.gz",
+      "archive_size": 24635401,
+      "archive_sha256": "36cd7990fe964a73fc17d0cfa7faf95e29e2d4cdfbd7c810bdb395f3e34c3f63",
+      "binary_size": 67195168,
+      "binary_sha256": "4bdfa50e6260f0a72618efc580674a3d9367bc81ee3d5ebba0ed02a4c400537f"
+    },
+    "macos-aarch64": {
+      "platform": "macos",
+      "architecture": "aarch64",
+      "build": "default",
+      "binary": "pc-mihomo",
+      "archive": "mihomo-darwin-arm64-v1.19.36.gz",
+      "archive_size": 22903729,
+      "archive_sha256": "49ef7ee8877093f645c1c3b233af7846411591fca2c02c95e9626ae558536acb",
+      "binary_size": 62707602,
+      "binary_sha256": "ab7097e9c93227b6f60db8640b3a5057d87e6120ccaaced8f3a4f2381569618d"
     }
   }
 }

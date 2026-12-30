@@ -2,7 +2,7 @@
 
 #[cfg(target_os = "linux")]
 use gpui::Decorations;
-use gpui::{div, px, AnyElement, App, ClickEvent, Context, SharedString, Styled, Window};
+use gpui::{AnyElement, App, ClickEvent, Context, SharedString, Styled, Window, div, px};
 
 use super::*;
 use crate::assets::ICON_TERMINAL;
